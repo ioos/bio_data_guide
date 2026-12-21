@@ -33,19 +33,19 @@ jobs:
       #   run: quarto install chromium
 
       - name: Install TinyTeX
-        uses: r-lib/actions/setup-tinytex@f9a764fea8d5c63df6ef9a5c7795bf7deb5d7e05  # v2
+        uses: r-lib/actions/setup-tinytex@1e03434f9fdf4224c0fdecbfa86c12cc9505979a  # v2
       
       - name: Install librsvg
         # convert svg to png for pdf
         run: brew install librsvg
         
       - name: Install R
-        uses: r-lib/actions/setup-r@f9a764fea8d5c63df6ef9a5c7795bf7deb5d7e05  # v2
+        uses: r-lib/actions/setup-r@1e03434f9fdf4224c0fdecbfa86c12cc9505979a  # v2
         with:
           r-version: '4.4.1'     # 2024-09-04
 
       - name: Install R dependencies
-        uses: r-lib/actions/setup-r-dependencies@f9a764fea8d5c63df6ef9a5c7795bf7deb5d7e05  # v2
+        uses: r-lib/actions/setup-r-dependencies@1e03434f9fdf4224c0fdecbfa86c12cc9505979a  # v2
         with:
           cache-version: 2
           
